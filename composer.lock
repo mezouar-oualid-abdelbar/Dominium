@@ -386,7 +386,7 @@
             "dist": {
                 "type": "path",
                 "url": "../DominiumFramework",
-                "reference": "201482ffcd746cd1b9d273f9a77fb035682a0d36"
+                "reference": "6616e19f78bbdfc17a00f3fc2484b7a09c7f81f7"
             },
             "require": {
                 "laravel/framework": "^13.17",
